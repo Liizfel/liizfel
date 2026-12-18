@@ -40,7 +40,7 @@
 > **Stacks:** React, Vite, Framer Motion, Tailwind CSS, Shadcn/UI.
 
 #### 📌 [Stocksys](https://github.com/Liizfel/stocksys) 
-**Sistema de Gestão e Controle** *(Altere este subtítulo se necessário)*
+**Sistema de Gestão e Controle** 
 > Aplicação robusta desenvolvida para otimizar fluxos de trabalho e gerenciamento. Foco em uma interface limpa que facilita a visualização de dados complexos e tomada de decisão.
 > 
 > **Stacks:** React, Node.js, Tailwind CSS *(Atualize com as stacks reais do projeto)*.
